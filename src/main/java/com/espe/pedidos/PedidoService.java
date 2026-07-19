@@ -18,7 +18,7 @@ public class PedidoService {
     }
 
     // Resultado del ciclo TDD de la Actividad 2 (Lab 2)
-   // public Pedido crearPedido(Pedido pedido) {
-     //   return pedidoRepository.save(pedido);
-  //  }
+   public Pedido crearPedido(Pedido pedido) {
+       return pedidoRepository.save(pedido);
+    }
 }
